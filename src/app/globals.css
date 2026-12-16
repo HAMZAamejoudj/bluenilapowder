@@ -1,26 +1,83 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-main: #F5F4FA;
+  --indigo-primary: #1B367C;
+  --nila-accent: #2E52A8;
+  --surface-secondary: #E6EAF6;
+  --warm-neutral: #EDE5D8;
+  --surface-dark: #0F1D4A;
+  --text-primary: #162246;
+  --text-secondary: #535E7D;
+  --border-subtle: #D5DCF0;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-bg-main: var(--bg-main);
+  --color-indigo-primary: var(--indigo-primary);
+  --color-nila-accent: var(--nila-accent);
+  --color-surface-secondary: var(--surface-secondary);
+  --color-warm-neutral: var(--warm-neutral);
+  --color-surface-dark: var(--surface-dark);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-border-subtle: var(--border-subtle);
+  --font-sans: "Inter", "Cairo", system-ui, -apple-system, sans-serif;
+  --font-serif: "Playfair Display", "Cairo", Georgia, serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  background-color: #F5F4FA;
+  color: #162246;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* Deep Blue Nila Gradient Surface (Hero, Footer, Dark Editorial Sections) */
+.nila-royal-bg {
+  background:
+    radial-gradient(ellipse at 18% 8%, rgba(56, 97, 204, 0.34), transparent 44%),
+    radial-gradient(ellipse at 52% 88%, rgba(46, 82, 168, 0.30), transparent 48%),
+    radial-gradient(ellipse at 95% 35%, rgba(30, 58, 138, 0.28), transparent 42%),
+    linear-gradient(135deg, #0D1942 0%, #162C6B 52%, #204096 100%);
+}
+
+/* Gold Gradient CTA inspired by BeautyProductsMorocco & Blue Nila Crest */
+.nila-gold-btn {
+  background: linear-gradient(135deg, #ecd086 0%, #d4a84f 55%, #c29136 100%);
+  color: #0f1d4a;
+}
+
+/* Typography Scale matching BeautyProductsMorocco */
+.hero-h1 {
+  font-family: var(--font-sans);
+  font-size: clamp(2rem, 3.6vw, 3.35rem);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+}
+
+.page-h1 {
+  font-family: var(--font-serif);
+  font-size: clamp(1.95rem, 3vw, 2.75rem);
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  font-weight: 700;
+}
+
+.section-h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(1.75rem, 2.4vw, 2.5rem);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  font-weight: 700;
 }

@@ -1,0 +1,273 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "products": "Produits",
+    "allProducts": "Tous les produits Nila",
+    "powder": "Poudre de Nila bleue",
+    "stone": "Pierre de Nila bleue",
+    "benefits": "Bienfaits",
+    "comparison": "Poudre vs Pierre",
+    "privateLabel": "Marque Blanche",
+    "wholesale": "Vente en Gros",
+    "quality": "Qualité",
+    "origin": "Origine",
+    "packaging": "Emballage",
+    "blog": "Blog",
+    "about": "À propos",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "requestQuote": "Demander un Devis",
+    "language": "Langue"
+  },
+  "hero": {
+    "eyebrow": "Spécialiste Nila Bleue Marocaine • Poudre et Pierre",
+    "h1": "Découvrez la Nila bleue marocaine, en Poudre et en Pierre.",
+    "subtitle": "Explorez les formats traditionnels de Nila bleue marocaine grâce à des spécifications transparentes, une documentation qualité par lot et un approvisionnement B2B et Marque Blanche.",
+    "ctaPrimary": "Explorer Nos Produits Nila",
+    "ctaSecondary": "Demander un Devis",
+    "badge1": "2 Formats Exclusifs",
+    "badge2": "COA et FDS sur demande",
+    "badge3": "Export B2B International"
+  },
+  "home": {
+    "formatsEyebrow": "Spécialisation Exclusive",
+    "formatsTitle": "Deux Formats Authentiques de Nila Bleue Marocaine",
+    "formatsSubtitle": "Nous nous consacrons exclusivement à la Nila bleue marocaine, sans diluer notre catalogue avec d'autres produits génériques.",
+    "viewPowder": "Découvrir la Poudre de Nila",
+    "viewStone": "Découvrir la Pierre de Nila",
+    "compareTitle": "Poudre vs Pierre en un coup d'œil",
+    "compareSubtitle": "Choisissez le format physique adapté à votre procédé de formulation, présentation retail et logistique.",
+    "compareCta": "Comparatif complet Poudre vs Pierre",
+    "transparencyEyebrow": "Composition et Vérification",
+    "transparencyTitle": "Transparence Basée sur la Documentation",
+    "transparencyBody": "Les produits Nila du marché varient selon les fournisseurs. Nous séparons les caractéristiques physiques vérifiées des déclarations analytiques de lot (INCI, COA, FDS) fournies sur demande.",
+    "transparencyCta": "Consulter Qualité et Documentation",
+    "appsEyebrow": "Applications Professionnelles",
+    "appsTitle": "Conçu pour Formulateurs, Spas et Marques",
+    "appsSubtitle": "Des masques hammam et gommages rincés aux coffrets apothicaires sur mesure.",
+    "wholesaleEyebrow": "Vente en Gros et Marque Blanche",
+    "wholesaleTitle": "Approvisionnement Vrac, Conditionnement et Export",
+    "wholesaleBody": "Expédié depuis la Zone Industrielle au Maroc en sacs vrac, seaux PEHD, sachets barrière et pots personnalisés avec nos partenaires logistiques.",
+    "wholesaleCta": "Programme Vente en Gros",
+    "privateLabelCta": "Services Marque Blanche",
+    "journalEyebrow": "Ressources Spécialisées",
+    "journalTitle": "Guides Éducatifs et Dossiers Techniques",
+    "journalCta": "Lire tous les articles",
+    "faqEyebrow": "Questions Acheteurs",
+    "faqTitle": "Foire Aux Questions",
+    "faqCta": "Voir toute la FAQ",
+    "finalCtaTitle": "Prêt à sourcer de la Nila bleue marocaine vérifiée ?",
+    "finalCtaBody": "Demandez nos tarifs de gros, la disponibilité d'échantillons ou le dossier technique de lot (COA, FDS, INCI) pour votre marché.",
+    "finalCtaButton": "Demander un Devis"
+  },
+  "productsPage": {
+    "title": "Catalogue Nila Bleue Marocaine",
+    "subtitle": "Notre catalogue est dédié exclusivement à la Nila bleue marocaine sous ses deux présentations : Poudre et Pierre.",
+    "compareBannerTitle": "Vous hésitez entre le format Poudre et le format Pierre ?",
+    "compareBannerCta": "Comparer Poudre vs Pierre"
+  },
+  "productDetail": {
+    "breadcrumbsHome": "Accueil",
+    "breadcrumbsProducts": "Produits",
+    "verifiedSpecs": "Caractéristiques vérifiées",
+    "selectGrade": "Grades / Formats disponibles",
+    "selectPackaging": "Options d'emballage",
+    "quantityLabel": "Quantité estimée",
+    "requestQuote": "Demander un Devis",
+    "requestSample": "Demander un Échantillon",
+    "requestDocs": "Demander les Documents Techniques",
+    "navOverview": "Présentation",
+    "navSpecs": "Spécifications",
+    "navComposition": "Composition",
+    "navPreparation": "Préparation",
+    "navTradition": "Contexte marocain",
+    "navApplications": "Applications",
+    "navComparison": "Poudre vs Pierre",
+    "navQuality": "Qualité",
+    "navPackaging": "Emballage",
+    "navBulk": "Vrac et Marque Blanche",
+    "navStorage": "Stockage",
+    "navFaq": "FAQ",
+    "sectionOverview": "Présentation Complète du Produit",
+    "sectionSpecs": "Spécifications Techniques",
+    "specColumnParam": "Paramètre",
+    "specColumnValue": "Spécification",
+    "specColumnStatus": "Vérification",
+    "statusConfirmed": "Confirmé",
+    "statusVerify": "Vérifier via COA",
+    "sectionComposition": "Composition et Identité du Produit",
+    "verifiedPointsTitle": "Caractéristiques confirmées",
+    "pendingPointsTitle": "Confirmé par dossier de lot",
+    "sectionPreparation": "Préparation et Production",
+    "sectionTradition": "Contexte Traditionnel Marocain",
+    "sectionApplications": "Applications Cosmétiques Appropriées",
+    "sectionComparison": "Comparaison Poudre vs Pierre",
+    "sectionQuality": "Évaluation Qualité et Authenticité",
+    "sectionPackaging": "Formats d'Emballage Disponibles",
+    "sectionBulk": "Achat en Gros et Vrac",
+    "sectionPrivateLabel": "Opportunités Marque Blanche",
+    "sectionStorage": "Stockage et Précautions",
+    "sectionFaq": "FAQ Spécifique au Produit",
+    "sectionRelated": "Articles Éducatifs Associés",
+    "finalCtaTitle": "Demandez Tarifs, Échantillons ou Dossier Technique",
+    "finalCtaBody": "Indiquez votre quantité, votre emballage préféré et votre pays de destination. Réponse sous 24 heures ouvrées."
+  },
+  "comparison": {
+    "title": "Poudre de Nila vs Pierre de Nila",
+    "subtitle": "Une comparaison objective pour aider fabricants cosmétiques, spas et distributeurs à choisir le format adapté sans allégations infondées.",
+    "colCharacteristic": "Caractéristique",
+    "colPowder": "Poudre de Nila bleue",
+    "colStone": "Pierre de Nila bleue",
+    "rows": [
+      { "label": "Forme physique", "powder": "Poudre sèche fluide", "stone": "Bloc solide / morceau brut ou portionné" },
+      { "label": "Composition et INCI", "powder": "Confirmé via COA de lot / fiche technique", "stone": "Confirmé via COA (solide naturel vs compressé)" },
+      { "label": "Méthode de préparation", "powder": "Tamisage et séchage pour dispersion rapide", "stone": "Moulage, compression ou découpe solide (vérifié)" },
+      { "label": "Texture", "powder": "Granulation fine et uniforme", "stone": "Surface mate légèrement friable" },
+      { "label": "Granulométrie", "powder": "Grade vérifié selon lot", "stone": "Non applicable sauf râpage ou broyage" },
+      { "label": "Manipulation en labo", "powder": "Dosage gravimétrique direct en masques et gommages", "stone": "Nécessite râpage ou dilution à l'eau avant usage" },
+      { "label": "Protection emballage", "powder": "Sacs doublés barrière à l'humidité", "stone": "Seaux PEHD amortis ou boîtes rigides" },
+      { "label": "Profil d'acheteur", "powder": "Laboratoires, fabricants, spas, e-commerce", "stone": "Herboristeries, coffrets hammam, cadeaux" },
+      { "label": "Documentation", "powder": "COA, FDS/MSDS et fiche INCI sur demande", "stone": "COA, FDS/MSDS et fiche INCI sur demande" }
+    ],
+    "guidanceTitle": "Quel format correspond à votre activité ?",
+    "guidancePowderTitle": "Choisissez la Poudre de Nila si vous...",
+    "guidancePowderText": "Formulez des masques, gommages ou savons à grande échelle et recherchez une dispersion directe sans broyage.",
+    "guidanceStoneTitle": "Choisissez la Pierre de Nila si vous...",
+    "guidanceStoneText": "Composez des coffrets hammam traditionnels, tenez une boutique apothicaire ou souhaitez un format solide sans poussière."
+  },
+  "benefits": {
+    "title": "Contexte Cosmétique et Usages de la Nila Bleue",
+    "subtitle": "Aperçu factuel des usages de la Nila bleue marocaine dans les soins rincés et rituels hammam, sans allégations médicales ou éclaircissantes non prouvées.",
+    "disclaimerTitle": "Positionnement Cosmétique Responsable",
+    "disclaimerBody": "Nous ne publions aucune garantie médicale ou éclaircissante non étayée. La Nila est fournie comme ingrédient cosmétique externe pour soins rincés.",
+    "cards": [
+      { "title": "Rituels Hammam et Corps", "body": "Associée à l'eau de rose ou aux argiles dans des masques courts à rincer." },
+      { "title": "Coloration Esthétique", "body": "Apporte une teinte bleu indigo distinctive dans les savons artisanaux et gommages." },
+      { "title": "Bases Exfoliantes Douces", "body": "Intégrée au sucre fin ou sel marin dans des soins laissant la peau nette et fraîche." },
+      { "title": "Intégration Validée en Labo", "body": "Les marques valident dosage, pH et rinçage sans tache lors d'essais préalables." }
+    ]
+  },
+  "privateLabel": {
+    "title": "Marque Blanche — Nila Bleue Marocaine",
+    "subtitle": "Lancez votre propre gamme de Poudre ou Pierre de Nila bleue avec emballage conforme, numérotation de lot et documentation export.",
+    "steps": [
+      { "title": "1. Choix du Format", "body": "Sélectionnez la Poudre de Nila ou la Pierre de Nila portionnée." },
+      { "title": "2. Choix du Contenant", "body": "Pots verre/mat anti-UV, sachets doypack barrière ou coffrets rigides." },
+      { "title": "3. Étiquetage et Conformité", "body": "Étiquettes résistantes à l'eau avec votre marque, lot, poids net et INCI." },
+      { "title": "4. Contrôle et Expédition", "body": "Contrôle final et expédition via DHL, FedEx, Aramex, TNT, EMS ou Chronopost." }
+    ],
+    "designEyebrow": "Studio Graphique Intégré",
+    "designTitle": "Designer Dédié aux Étiquettes — Normes Européennes et Américaines",
+    "designBody": "Nous mettons à la disposition de nos clients Marque Blanche un designer dédié pour concevoir les étiquettes commerciales de vos produits selon les normes européennes (UE) et américaines (FDA).",
+    "designFeatures": [
+      { "title": "Design Commercial Sur Mesure", "body": "Mise en page professionnelle adaptée à vos pots, sachets barrière ou coffrets." },
+      { "title": "Structure Normes UE et US", "body": "Intégration conforme de la liste INCI, du poids net, de l'origine et des mentions d'usage." },
+      { "title": "Date de Lot et Traçabilité", "body": "Impression claire de la date de production et du numéro de lot sur chaque unité." },
+      { "title": "Date d'Expiration (DLUO)", "body": "Affichage normalisé de la date de fin de validité adaptée aux marchés européens et américains." }
+    ]
+  },
+  "wholesale": {
+    "title": "Vente en Gros et Vrac",
+    "subtitle": "Approvisionnement direct B2B depuis la Zone Industrielle au Maroc pour fabricants, distributeurs, importateurs et spas.",
+    "logisticsTitle": "Partenaires Logistiques Internationaux",
+    "paymentsTitle": "Moyens de Paiement B2B Acceptés",
+    "tiersTitle": "Capacités d'Approvisionnement Vrac"
+  },
+  "packaging": {
+    "title": "Spécifications d'Emballage",
+    "subtitle": "Sacs vrac barrière à l'humidité, seaux PEHD antichoc et contenants Marque Blanche conçus pour la Poudre et la Pierre de Nila."
+  },
+  "quality": {
+    "title": "Qualité, Authenticité et Documentation",
+    "subtitle": "Notre cadre de vérification assure une transparence totale sur l'identité des ingrédients, la traçabilité et la conformité export.",
+    "docsList": [
+      { "code": "COA", "title": "Certificat d'Analyse", "desc": "Aspect physique, humidité et limites de contaminants par lot sur demande." },
+      { "code": "FDS / MSDS", "title": "Fiche de Données de Sécurité", "desc": "Manipulation, stockage, EPI et classification transport aérien et maritime." },
+      { "code": "INCI", "title": "Déclaration INCI et Colorant", "desc": "Composition confirmée et index CI pour dossiers CPNP UE, MoCRA et SFDA." },
+      { "code": "ORIGINE", "title": "Traçabilité par Lot", "desc": "Expéditions codées par lot depuis notre site en Zone Industrielle au Maroc." }
+    ]
+  },
+  "origin": {
+    "title": "Origine Marocaine et Usages Traditionnels",
+    "subtitle": "Comprendre l'héritage culturel de la Nila bleue dans le Sud marocain et son évolution vers les standards cosmétiques modernes.",
+    "sections": [
+      {
+        "heading": "Patrimoine Saharien et du Sud Marocain",
+        "body": "La Nila bleue occupe une place historique dans le Sud marocain, liée aux étoffes teintes à l'indigo (melhfa) et aux rituels corporels traditionnels."
+      },
+      {
+        "heading": "Du Souk Traditionnel à l'Export Moderne",
+        "body": "Les marques modernes exigent une granulométrie régulière, un emballage barrière et une conformité INCI/COA. Nous relions ce patrimoine au contrôle qualité B2B."
+      }
+    ]
+  },
+  "about": {
+    "title": "À propos de BlueNilaPowder.com",
+    "subtitle": "Une plateforme marocaine spécialisée dédiée exclusivement à la Poudre et à la Pierre de Nila bleue marocaine.",
+    "body1": "Contrairement aux sites généralistes mélangeant des dizaines de produits, BlueNilaPowder.com s'adresse exclusivement aux marques, formulateurs, spas et importateurs de Nila bleue.",
+    "body2": "Basés en Zone Industrielle au Maroc, nous assurons la vente en gros, la Marque Blanche, l'envoi d'échantillons et la documentation technique."
+  },
+  "blog": {
+    "title": "Journal Technique Nila Bleue",
+    "subtitle": "Guides techniques originaux, comparatifs de formats et analyses réglementaires pour acheteurs professionnels.",
+    "readMore": "Lire l'article",
+    "minRead": "min de lecture",
+    "backToBlog": "Retour aux articles"
+  },
+  "faq": {
+    "title": "Foire Aux Questions",
+    "subtitle": "Réponses aux questions techniques, réglementaires, d'emballage et de commandes en gros."
+  },
+  "contact": {
+    "title": "Contacter Notre Équipe Export",
+    "subtitle": "Joignez directement notre bureau B2B au Maroc pour tarifs de gros, échantillons ou dossiers techniques.",
+    "whatsappLabel": "WhatsApp B2B",
+    "emailLabel": "Email Export",
+    "locationLabel": "Site de Production",
+    "responseNote": "Notre équipe répond à toute demande B2B sous 24 heures ouvrées."
+  },
+  "quote": {
+    "title": "Demander un Devis, Échantillon ou Dossier Technique",
+    "subtitle": "Complétez le formulaire avec le format, la quantité et le pays de destination. Aucune redirection externe.",
+    "fullName": "Nom complet",
+    "company": "Entreprise / Marque",
+    "email": "Email professionnel",
+    "country": "Pays de destination",
+    "product": "Format produit",
+    "productPowder": "Poudre de Nila bleue marocaine",
+    "productStone": "Pierre de Nila bleue marocaine",
+    "productBoth": "Poudre et Pierre",
+    "serviceType": "Type de demande",
+    "serviceWholesale": "Commande Gros / Vrac",
+    "servicePrivateLabel": "Marque Blanche / OEM",
+    "serviceSample": "Demande d'Échantillon",
+    "serviceDocs": "Documents Techniques (COA / FDS / INCI)",
+    "quantity": "Quantité estimée (kg / unités)",
+    "notes": "Préférence d'emballage et notes",
+    "submit": "Envoyer la Demande",
+    "submitting": "Envoi en cours...",
+    "successTitle": "Demande Enregistrée",
+    "successBody": "Merci. Votre demande a été transmise à notre bureau export. Pour un échange immédiat, contactez-nous sur WhatsApp B2B."
+  },
+  "legal": {
+    "privacyTitle": "Politique de Confidentialité",
+    "privacyUpdated": "Dernière mise à jour : Décembre 2026",
+    "privacyIntro": "BlueNilaPowder.com collecte uniquement les coordonnées professionnelles transmises volontairement via nos formulaires pour répondre aux demandes de devis et documentation.",
+    "termsTitle": "Conditions Générales",
+    "termsUpdated": "Dernière mise à jour : Décembre 2026",
+    "termsIntro": "Toutes les commandes en gros, Marque Blanche et échantillons sont soumises à facture proforma confirmée, disponibilité de lot et conformité réglementaire du pays importateur."
+  },
+  "footer": {
+    "tagline": "Fournisseur B2B spécialisé en Poudre et Pierre de Nila bleue marocaine depuis la Zone Industrielle, Maroc.",
+    "colProducts": "Produits",
+    "colCompany": "Ressources",
+    "colLegal": "Légal et Support",
+    "colContact": "Contact Export",
+    "rights": "Tous droits réservés."
+  },
+  "notFound": {
+    "title": "Page Introuvable",
+    "body": "La page recherchée n'existe pas ou a été déplacée.",
+    "cta": "Retour à l'accueil"
+  }
+}

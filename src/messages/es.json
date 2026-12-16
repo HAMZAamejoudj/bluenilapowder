@@ -1,0 +1,273 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "products": "Productos",
+    "allProducts": "Todos los productos Nila",
+    "powder": "Polvo de Nila azul",
+    "stone": "Piedra de Nila azul",
+    "benefits": "Beneficios",
+    "comparison": "Polvo vs Piedra",
+    "privateLabel": "Marca Blanca",
+    "wholesale": "Venta al por Mayor",
+    "quality": "Calidad",
+    "origin": "Origen",
+    "packaging": "Envase",
+    "blog": "Blog",
+    "about": "Nosotros",
+    "faq": "FAQ",
+    "contact": "Contacto",
+    "requestQuote": "Solicitar Presupuesto",
+    "language": "Idioma"
+  },
+  "hero": {
+    "eyebrow": "Especialista en Nila Azul Marroquí • Polvo y Piedra",
+    "h1": "Descubra la Nila azul marroquí, en Polvo y en Piedra.",
+    "subtitle": "Explore los formatos tradicionales de Nila azul marroquí mediante especificaciones técnicas transparentes, documentación de calidad por lote y suministro B2B y Marca Blanca.",
+    "ctaPrimary": "Explorar Productos Nila",
+    "ctaSecondary": "Solicitar Presupuesto",
+    "badge1": "2 Formatos Exclusivos",
+    "badge2": "COA y FDS por lote bajo solicitud",
+    "badge3": "Exportación B2B Global"
+  },
+  "home": {
+    "formatsEyebrow": "Especialización Exclusiva",
+    "formatsTitle": "Dos Formatos Auténticos de Nila Azul Marroquí",
+    "formatsSubtitle": "Nos especializamos exclusivamente en Nila azul marroquí, sin diluir nuestro catálogo con otros productos genéricos.",
+    "viewPowder": "Explorar Polvo de Nila",
+    "viewStone": "Explorar Piedra de Nila",
+    "compareTitle": "Polvo vs. Piedra de un vistazo",
+    "compareSubtitle": "Elija el formato físico que mejor se adapte a su formulación, presentación comercial y logística.",
+    "compareCta": "Comparativa completa Polvo vs Piedra",
+    "transparencyEyebrow": "Composición y Verificación",
+    "transparencyTitle": "Transparencia de Ingredientes Basada en Evidencia",
+    "transparencyBody": "Los productos Nila del mercado varían según el proveedor. Distinguimos las características físicas verificadas de las declaraciones de laboratorio por lote (INCI, COA, FDS) entregadas bajo solicitud.",
+    "transparencyCta": "Ver Calidad y Documentación",
+    "appsEyebrow": "Aplicaciones Profesionales",
+    "appsTitle": "Diseñado para Formuladores, Spas y Marcas",
+    "appsSubtitle": "Desde mascarillas de hammam y exfoliantes con aclarado hasta sets de botica personalizados.",
+    "wholesaleEyebrow": "Mayorista y Marca Blanca",
+    "wholesaleTitle": "Suministro a Granel, Envase Personalizado y Exportación",
+    "wholesaleBody": "Enviado desde Zona Industrial, Marruecos en sacos a granel, cubos HDPE, bolsas barrera y tarros personalizados con socios logísticos globales.",
+    "wholesaleCta": "Programa Mayorista",
+    "privateLabelCta": "Servicios Marca Blanca",
+    "journalEyebrow": "Recursos Especializados",
+    "journalTitle": "Guías Educativas y Fichas Técnicas",
+    "journalCta": "Leer todos los artículos",
+    "faqEyebrow": "Preguntas Frecuentes",
+    "faqTitle": "Preguntas Frecuentes de Compradores",
+    "faqCta": "Ver FAQ completo",
+    "finalCtaTitle": "¿Listo para abastecerse de Nila azul marroquí verificada?",
+    "finalCtaBody": "Solicite precios al por mayor, muestras o documentación técnica de lote (COA, FDS, INCI) para su mercado.",
+    "finalCtaButton": "Solicitar Presupuesto"
+  },
+  "productsPage": {
+    "title": "Catálogo de Nila Azul Marroquí",
+    "subtitle": "Nuestro catálogo está dedicado exclusivamente a la Nila azul marroquí en sus dos presentaciones: Polvo y Piedra.",
+    "compareBannerTitle": "¿Duda entre el formato Polvo y el formato Piedra?",
+    "compareBannerCta": "Comparar Polvo vs Piedra"
+  },
+  "productDetail": {
+    "breadcrumbsHome": "Inicio",
+    "breadcrumbsProducts": "Productos",
+    "verifiedSpecs": "Características verificadas",
+    "selectGrade": "Grados / Formatos disponibles",
+    "selectPackaging": "Opciones de envase",
+    "quantityLabel": "Cantidad estimada",
+    "requestQuote": "Solicitar Presupuesto",
+    "requestSample": "Solicitar Muestra",
+    "requestDocs": "Solicitar Documentos Técnicos",
+    "navOverview": "Resumen",
+    "navSpecs": "Especificaciones",
+    "navComposition": "Composición",
+    "navPreparation": "Preparación",
+    "navTradition": "Contexto marroquí",
+    "navApplications": "Aplicaciones",
+    "navComparison": "Polvo vs Piedra",
+    "navQuality": "Calidad",
+    "navPackaging": "Envase",
+    "navBulk": "Granel y Marca Blanca",
+    "navStorage": "Almacenamiento",
+    "navFaq": "FAQ",
+    "sectionOverview": "Descripción Completa del Producto",
+    "sectionSpecs": "Especificaciones Técnicas",
+    "specColumnParam": "Parámetro",
+    "specColumnValue": "Especificación",
+    "specColumnStatus": "Verificación",
+    "statusConfirmed": "Confirmado",
+    "statusVerify": "Verificar vía COA",
+    "sectionComposition": "Composición e Identidad del Producto",
+    "verifiedPointsTitle": "Características confirmadas",
+    "pendingPointsTitle": "Verificado por dossier de lote",
+    "sectionPreparation": "Preparación y Producción",
+    "sectionTradition": "Contexto Tradicional Marroquí",
+    "sectionApplications": "Aplicaciones Cosméticas Adecuadas",
+    "sectionComparison": "Comparación Polvo vs Piedra",
+    "sectionQuality": "Evaluación de Calidad y Autenticidad",
+    "sectionPackaging": "Formatos de Envase Disponibles",
+    "sectionBulk": "Compra al por Mayor y Granel",
+    "sectionPrivateLabel": "Oportunidades de Marca Blanca",
+    "sectionStorage": "Almacenamiento y Precauciones",
+    "sectionFaq": "FAQ Específico del Producto",
+    "sectionRelated": "Artículos Educativos Relacionados",
+    "finalCtaTitle": "Solicite Precios, Muestras o Dossier Técnico",
+    "finalCtaBody": "Indique cantidad, envase preferido y país de destino. Nuestro equipo responde en 24 horas hábiles."
+  },
+  "comparison": {
+    "title": "Polvo de Nila vs. Piedra de Nila",
+    "subtitle": "Comparativa objetiva para ayudar a fabricantes cosméticos, spas y distribuidores a elegir el formato adecuado sin afirmaciones infundadas.",
+    "colCharacteristic": "Característica",
+    "colPowder": "Polvo de Nila azul",
+    "colStone": "Piedra de Nila azul",
+    "rows": [
+      { "label": "Forma física", "powder": "Polvo seco fluido", "stone": "Bloque sólido / pieza irregular o porcionada" },
+      { "label": "Composición e INCI", "powder": "Confirmado por COA de lote / ficha técnica", "stone": "Confirmado por COA (sólido natural vs comprimido)" },
+      { "label": "Método de preparación", "powder": "Tamizado y secado para dispersión uniforme", "stone": "Moldeado, comprimido o corte sólido (verificado)" },
+      { "label": "Textura", "powder": "Granulación fina y uniforme", "stone": "Superficie mate ligeramente friable" },
+      { "label": "Tamaño de partícula", "powder": "Grado verificado según lote", "stone": "No aplicable salvo rallado o triturado" },
+      { "label": "Manejo en formulación", "powder": "Dosificación directa en mascarillas y exfoliantes", "stone": "Requiere rallar o disolver en agua antes de usar" },
+      { "label": "Protección de envase", "powder": "Bolsas o sacos con barrera antihumedad", "stone": "Cubos HDPE acolchados o cajas rígidas" },
+      { "label": "Perfil de comprador", "powder": "Laboratorios, fabricantes, spas, e-commerce", "stone": "Boticas, sets de hammam tradicional, regalos" },
+      { "label": "Documentación", "powder": "COA, FDS/MSDS y ficha INCI bajo solicitud", "stone": "COA, FDS/MSDS y ficha INCI bajo solicitud" }
+    ],
+    "guidanceTitle": "¿Qué formato se adapta a su negocio?",
+    "guidancePowderTitle": "Elija Polvo de Nila si usted...",
+    "guidancePowderText": "Formula mascarillas, exfoliantes o jabones a escala y busca dispersión rápida sin trituración.",
+    "guidanceStoneTitle": "Elija Piedra de Nila si usted...",
+    "guidanceStoneText": "Ofrece sets tradicionales de hammam, venta en botica o un formato sólido sin polvo en suspensión."
+  },
+  "benefits": {
+    "title": "Contexto Cosmético y Aplicaciones de la Nila Azul",
+    "subtitle": "Resumen basado en evidencia sobre el uso de la Nila azul marroquí en cuidados con aclarado y rituales de hammam.",
+    "disclaimerTitle": "Posicionamiento Cosmético Responsable",
+    "disclaimerBody": "No publicamos promesas médicas ni aclarantes sin respaldo. La Nila azul se suministra como ingrediente cosmético externo para productos con aclarado.",
+    "cards": [
+      { "title": "Rituales de Hammam y Cuerpo", "body": "Combinada con agua de rosas o arcillas en mascarillas cortas con aclarado." },
+      { "title": "Coloración Estética Distintiva", "body": "Aporta un tono azul índigo intenso muy valorado en jabones artesanales y exfoliantes." },
+      { "title": "Bases Exfoliantes Suaves", "body": "Se integra con azúcar o sal marina en fórmulas pensadas para dejar la piel limpia y fresca." },
+      { "title": "Integración Validada en Laboratorio", "body": "Las marcas validan dosificación, pH y aclarado sin manchas en ensayos previos." }
+    ]
+  },
+  "privateLabel": {
+    "title": "Marca Blanca — Nila Azul Marroquí",
+    "subtitle": "Lance su propia línea de Polvo o Piedra de Nila azul con envase conforme, codificación de lote y documentación de exportación.",
+    "steps": [
+      { "title": "1. Selección de Formato", "body": "Elija entre Polvo de Nila o Piedra de Nila porcionada." },
+      { "title": "2. Selección de Envase", "body": "Tarros de vidrio/mate anti-UV, bolsas doypack barrera o cajas rígidas." },
+      { "title": "3. Etiquetado y Normativa", "body": "Etiquetas resistentes al agua con su marca, código de lote, peso neto e INCI." },
+      { "title": "4. Control y Envío", "body": "Inspección final y envío internacional vía DHL, FedEx, Aramex, TNT, EMS o Chronopost." }
+    ],
+    "designEyebrow": "Estudio de Diseño Integrado",
+    "designTitle": "Diseñador Dedicado de Etiquetas — Estándares Europeos y Americanos",
+    "designBody": "Ponemos a disposición de nuestros clientes de Marca Blanca un diseñador especializado para preparar las etiquetas comerciales de sus productos conforme a las normativas europeas (UE) y americanas (FDA).",
+    "designFeatures": [
+      { "title": "Diseño Comercial a Medida", "body": "Maquetación profesional adaptada a sus tarros, bolsas barrera o cajas rígidas." },
+      { "title": "Estructura Normativa UE y EE. UU.", "body": "Ubicación reglamentaria para lista INCI, peso neto, origen e instrucciones de uso." },
+      { "title": "Fecha de Lote y Trazabilidad", "body": "Impresión clara de la fecha de producción y código de lote en cada unidad." },
+      { "title": "Fecha de Caducidad", "body": "Formato estandarizado de fecha de vencimiento para mercados europeos y americanos." }
+    ]
+  },
+  "wholesale": {
+    "title": "Granel y Venta al por Mayor",
+    "subtitle": "Abastecimiento directo B2B desde Zona Industrial, Marruecos para fabricantes, distribuidores, importadores y spas.",
+    "logisticsTitle": "Socios Logísticos Internacionales",
+    "paymentsTitle": "Métodos de Pago B2B Aceptados",
+    "tiersTitle": "Capacidades de Suministro a Granel"
+  },
+  "packaging": {
+    "title": "Especificaciones de Envase",
+    "subtitle": "Sacos con barrera antihumedad, cubos HDPE antigolpes y envases de Marca Blanca diseñados para Polvo y Piedra de Nila."
+  },
+  "quality": {
+    "title": "Calidad, Autenticidad y Documentación",
+    "subtitle": "Nuestro marco de verificación garantiza transparencia total sobre identidad de ingredientes, trazabilidad y cumplimiento exportador.",
+    "docsList": [
+      { "code": "COA", "title": "Certificado de Análisis", "desc": "Aspecto físico, humedad y límites de contaminantes por lote bajo solicitud." },
+      { "code": "FDS / MSDS", "title": "Ficha de Datos de Seguridad", "desc": "Manejo, almacenamiento, EPI y clasificación para transporte aéreo y marítimo." },
+      { "code": "INCI", "title": "Declaración de Ingredientes", "desc": "Composición confirmada e índice CI para registros UE CPNP, FDA MoCRA y SFDA." },
+      { "code": "ORIGEN", "title": "Trazabilidad por Lote", "desc": "Envíos codificados por lote desde nuestra instalación en Zona Industrial, Marruecos." }
+    ]
+  },
+  "origin": {
+    "title": "Origen Marroquí y Usos Tradicionales",
+    "subtitle": "Comprendiendo la herencia cultural de la Nila azul en el sur de Marruecos y su evolución hacia la cosmética moderna.",
+    "sections": [
+      {
+        "heading": "Herencia Sahariana y del Sur de Marruecos",
+        "body": "La Nila azul ocupa un lugar histórico en el sur de Marruecos, vinculada a las telas teñidas de índigo (melhfa) y los rituales tradicionales de cuidado corporal."
+      },
+      {
+        "heading": "Del Zoco Tradicional a la Exportación Moderna",
+        "body": "Hoy en día, las marcas exigen granulación uniforme, envases barrera y cumplimiento INCI/COA documentado. Conectamos esta herencia con el control de calidad B2B."
+      }
+    ]
+  },
+  "about": {
+    "title": "Sobre BlueNilaPowder.com",
+    "subtitle": "Plataforma marroquí especializada dedicada exclusivamente al Polvo y a la Piedra de Nila azul marroquí.",
+    "body1": "A diferencia de catálogos generalistas que mezclan decenas de productos, BlueNilaPowder.com está creado exclusivamente para marcas, formuladores, spas e importadores de Nila azul.",
+    "body2": "Operando desde Zona Industrial, Marruecos, ofrecemos suministro mayorista, Marca Blanca, muestras y documentación técnica."
+  },
+  "blog": {
+    "title": "Revista Técnica de Nila Azul",
+    "subtitle": "Guías técnicas originales, comparativas de formatos y análisis regulatorios para compradores profesionales.",
+    "readMore": "Leer artículo",
+    "minRead": "min de lectura",
+    "backToBlog": "Volver a todos los artículos"
+  },
+  "faq": {
+    "title": "Preguntas Frecuentes",
+    "subtitle": "Respuestas a dudas técnicas, regulatorias, de envase y pedidos al por mayor."
+  },
+  "contact": {
+    "title": "Contacte con Nuestro Equipo de Exportación",
+    "subtitle": "Comuníquese directamente con nuestra mesa B2B en Marruecos para precios mayoristas, muestras o fichas técnicas.",
+    "whatsappLabel": "WhatsApp B2B",
+    "emailLabel": "Email de Exportación",
+    "locationLabel": "Ubicación",
+    "responseNote": "Nuestro equipo responde a todas las consultas B2B en menos de 24 horas hábiles."
+  },
+  "quote": {
+    "title": "Solicitar Presupuesto, Muestra o Dossier Técnico",
+    "subtitle": "Complete el formulario con el formato, la cantidad y el mercado de destino. Sin redirecciones externas.",
+    "fullName": "Nombre completo",
+    "company": "Empresa / Marca",
+    "email": "Email profesional",
+    "country": "País de destino",
+    "product": "Formato de producto",
+    "productPowder": "Polvo de Nila azul marroquí",
+    "productStone": "Piedra de Nila azul marroquí",
+    "productBoth": "Polvo y Piedra",
+    "serviceType": "Tipo de solicitud",
+    "serviceWholesale": "Pedido Mayorista / Granel",
+    "servicePrivateLabel": "Marca Blanca / OEM",
+    "serviceSample": "Solicitud de Muestra",
+    "serviceDocs": "Documentos Técnicos (COA / FDS / INCI)",
+    "quantity": "Cantidad estimada (kg / unidades)",
+    "notes": "Preferencia de envase y notas adicionales",
+    "submit": "Enviar Solicitud",
+    "submitting": "Enviando...",
+    "successTitle": "Solicitud Recibida",
+    "successBody": "Gracias. Su consulta ha sido registrada para nuestro equipo de exportación. Para atención inmediata, escríbanos por WhatsApp B2B."
+  },
+  "legal": {
+    "privacyTitle": "Política de Privacidad",
+    "privacyUpdated": "Última actualización: Diciembre 2026",
+    "privacyIntro": "BlueNilaPowder.com recopila únicamente los datos de contacto empresarial enviados voluntariamente en nuestros formularios para atender solicitudes de presupuesto y documentación.",
+    "termsTitle": "Términos y Condiciones",
+    "termsUpdated": "Última actualización: Diciembre 2026",
+    "termsIntro": "Todos los pedidos mayoristas, de Marca Blanca y muestras están sujetos a factura proforma confirmada, disponibilidad de lote y verificación regulatoria en el país de destino."
+  },
+  "footer": {
+    "tagline": "Proveedor B2B especializado en Polvo y Piedra de Nila azul marroquí desde Zona Industrial, Marruecos.",
+    "colProducts": "Productos",
+    "colCompany": "Recursos",
+    "colLegal": "Legal y Soporte",
+    "colContact": "Contacto Exportación",
+    "rights": "Todos los derechos reservados."
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "body": "La página que busca no existe o ha sido trasladada.",
+    "cta": "Volver al inicio"
+  }
+}

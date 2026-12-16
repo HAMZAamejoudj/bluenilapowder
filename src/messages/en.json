@@ -1,0 +1,273 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "allProducts": "All Blue Nila Products",
+    "powder": "Blue Nila Powder",
+    "stone": "Blue Nila Stone",
+    "benefits": "Benefits",
+    "comparison": "Powder vs Stone",
+    "privateLabel": "Private Label",
+    "wholesale": "Wholesale",
+    "quality": "Quality",
+    "origin": "Origin",
+    "packaging": "Packaging",
+    "blog": "Blog",
+    "about": "About Us",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "requestQuote": "Request a Quote",
+    "language": "Language"
+  },
+  "hero": {
+    "eyebrow": "Moroccan Blue Nila Specialist • Powder and Stone",
+    "h1": "Discover Moroccan Blue Nila, in Powder and Stone.",
+    "subtitle": "Explore traditional Moroccan Blue Nila formats through transparent product specifications, batch-verified quality documentation, and professional B2B and Private Label sourcing.",
+    "ctaPrimary": "Explore Our Nila Products",
+    "ctaSecondary": "Request a Quote",
+    "badge1": "2 Exclusive Formats",
+    "badge2": "Batch COA and SDS On Request",
+    "badge3": "Global B2B Export"
+  },
+  "home": {
+    "formatsEyebrow": "Exclusive Product Focus",
+    "formatsTitle": "Two Authentic Moroccan Blue Nila Formats",
+    "formatsSubtitle": "We specialize exclusively in Moroccan Blue Nila—never diluting our catalog with unrelated oils or generic commodities.",
+    "viewPowder": "Explore Blue Nila Powder",
+    "viewStone": "Explore Blue Nila Stone",
+    "compareTitle": "Powder vs. Stone at a Glance",
+    "compareSubtitle": "Choose the physical format that matches your formulation workflow, retail presentation, and shipping requirements.",
+    "compareCta": "Full Powder vs Stone Comparison",
+    "transparencyEyebrow": "Composition and Verification",
+    "transparencyTitle": "Evidence-First Ingredient Transparency",
+    "transparencyBody": "Commercial Blue Nila products vary across suppliers—some are botanical preparations, others are mineral-based or formulated pigments. We distinguish verified physical traits from batch-specific laboratory declarations (INCI, COA, SDS) delivered upon request.",
+    "transparencyCta": "Inspect Quality and Documentation",
+    "appsEyebrow": "Professional Applications",
+    "appsTitle": "Built for Formulators, Spas and Beauty Brands",
+    "appsSubtitle": "From rinse-off hammam masks and exfoliating scrubs to bespoke apothecary retail sets.",
+    "wholesaleEyebrow": "Wholesale and Private Label",
+    "wholesaleTitle": "Bulk Supply, Custom Packaging and International Dispatch",
+    "wholesaleBody": "Supplied from Industrial Zone, Morocco in bulk bags, HDPE pails, barrier pouches, and custom-labeled retail jars with global courier and freight partners.",
+    "wholesaleCta": "Explore Wholesale Program",
+    "privateLabelCta": "Private Label Services",
+    "journalEyebrow": "Specialist Resources",
+    "journalTitle": "Educational Guides and Technical Briefs",
+    "journalCta": "Read All Articles",
+    "faqEyebrow": "Buyer Questions",
+    "faqTitle": "Frequently Asked Questions",
+    "faqCta": "View Full FAQ",
+    "finalCtaTitle": "Ready to Source Verified Moroccan Blue Nila?",
+    "finalCtaBody": "Request wholesale pricing, sample availability, or batch technical documentation (COA, SDS, INCI) tailored to your destination market.",
+    "finalCtaButton": "Request a Quote"
+  },
+  "productsPage": {
+    "title": "Moroccan Blue Nila Product Catalog",
+    "subtitle": "Our catalog is dedicated exclusively to Moroccan Blue Nila in its two commercial presentations: Powder and Stone.",
+    "compareBannerTitle": "Not sure whether to source Powder or Stone?",
+    "compareBannerCta": "Compare Powder vs Stone"
+  },
+  "productDetail": {
+    "breadcrumbsHome": "Home",
+    "breadcrumbsProducts": "Products",
+    "verifiedSpecs": "Verified Characteristics",
+    "selectGrade": "Available Grades / Formats",
+    "selectPackaging": "Packaging Options",
+    "quantityLabel": "Estimated Order Quantity",
+    "requestQuote": "Request a Quote",
+    "requestSample": "Request a Sample",
+    "requestDocs": "Request Technical Documents",
+    "navOverview": "Overview",
+    "navSpecs": "Specifications",
+    "navComposition": "Composition and Identity",
+    "navPreparation": "Preparation",
+    "navTradition": "Moroccan Context",
+    "navApplications": "Cosmetic Uses",
+    "navComparison": "Powder vs Stone",
+    "navQuality": "Quality and Authenticity",
+    "navPackaging": "Packaging",
+    "navBulk": "Bulk and Private Label",
+    "navStorage": "Storage and Precautions",
+    "navFaq": "FAQ",
+    "sectionOverview": "Comprehensive Product Overview",
+    "sectionSpecs": "Technical Specifications",
+    "specColumnParam": "Parameter",
+    "specColumnValue": "Specification",
+    "specColumnStatus": "Verification",
+    "statusConfirmed": "Confirmed",
+    "statusVerify": "Verify via COA",
+    "sectionComposition": "Composition and Product Identity",
+    "verifiedPointsTitle": "Confirmed Characteristics",
+    "pendingPointsTitle": "Verified per Batch Dossier",
+    "sectionPreparation": "Preparation and Production",
+    "sectionTradition": "Traditional Moroccan Context",
+    "sectionApplications": "Appropriate Cosmetic Applications",
+    "sectionComparison": "Powder vs. Stone Comparison",
+    "sectionQuality": "Quality Evaluation and Authenticity",
+    "sectionPackaging": "Available Packaging Formats",
+    "sectionBulk": "Bulk and Wholesale Purchasing",
+    "sectionPrivateLabel": "Private Label Opportunities",
+    "sectionStorage": "Storage and Precautions",
+    "sectionFaq": "Product-Specific FAQ",
+    "sectionRelated": "Related Educational Articles",
+    "finalCtaTitle": "Request Pricing, Samples, or Technical Dossier",
+    "finalCtaBody": "Share your target quantity, packaging preference, and destination country. Our export team responds within 24 business hours."
+  },
+  "comparison": {
+    "title": "Blue Nila Powder vs. Blue Nila Stone",
+    "subtitle": "An objective, side-by-side comparison to help cosmetic manufacturers, spas, and retailers select the right format without unverified marketing claims.",
+    "colCharacteristic": "Characteristic",
+    "colPowder": "Blue Nila Powder",
+    "colStone": "Blue Nila Stone",
+    "rows": [
+      { "label": "Physical Form", "powder": "Free-flowing dry powder", "stone": "Solid block / irregular or portioned piece" },
+      { "label": "Composition and INCI", "powder": "Confirmed per batch COA / formulation sheet", "stone": "Confirmed per batch COA (natural vs. compressed solid)" },
+      { "label": "Preparation Method", "powder": "Sieved and dried for uniform dispersion", "stone": "Molded, compressed, or solid-cut piece (verified per batch)" },
+      { "label": "Texture", "powder": "Fine, uniform granulation", "stone": "Matte, slightly friable solid surface" },
+      { "label": "Particle / Mesh Size", "powder": "Verified grade per batch specification", "stone": "Not applicable unless grated or crushed by user" },
+      { "label": "Formulation Handling", "powder": "Direct gravimetric dosing into masks, scrubs and soaps", "stone": "Requires grating, crushing, or rubbing in water prior to use" },
+      { "label": "Packaging Protection", "powder": "Moisture-barrier double-lined bags or pouches", "stone": "Shock-cushioned HDPE pails or rigid boxes to prevent chipping" },
+      { "label": "Primary Buyer Fit", "powder": "Cosmetic labs, manufacturers, spa backbar, e-commerce", "stone": "Apothecary retail, traditional hammam kits, gift sets" },
+      { "label": "Documentation", "powder": "Batch COA, SDS/MSDS, and INCI sheet on request", "stone": "Batch COA, SDS/MSDS, and INCI sheet on request" }
+    ],
+    "guidanceTitle": "Which Format Fits Your Business?",
+    "guidancePowderTitle": "Choose Blue Nila Powder if you...",
+    "guidancePowderText": "Formulate rinse-off masks, sugar scrubs, or cleansers at scale, require fast dispersion without crushing, or pack lightweight retail pouches.",
+    "guidanceStoneTitle": "Choose Blue Nila Stone if you...",
+    "guidanceStoneText": "Curate traditional Moroccan hammam kits, operate apothecary retail shelves, or want a tactile solid format with minimal airborne dust."
+  },
+  "benefits": {
+    "title": "Cosmetic Context and Applications of Blue Nila",
+    "subtitle": "Evidence-informed overview of how Moroccan Blue Nila is used in professional rinse-off skincare, hammam rituals, and cosmetic formulations—without unsupported medical or skin-bleaching claims.",
+    "disclaimerTitle": "Responsible Cosmetic Positioning",
+    "disclaimerBody": "We do not publish unsupported skin-lightening, medical, or zero-side-effect guarantees. Blue Nila is supplied as a traditional cosmetic ingredient and colorant preparation for external rinse-off routines.",
+    "cards": [
+      { "title": "Traditional Hammam and Body Rituals", "body": "Blended with rose water, orange blossom hydrosol, or clays for short-contact rinse-off body and facial masks." },
+      { "title": "Visual and Aesthetic Coloration", "body": "Provides a distinctive deep royal-indigo hue valued in artisanal soaps, whipped scrubs, and spa preparations." },
+      { "title": "Gentle Exfoliation Carriers", "body": "Pairs with fine sugar, sea salt, or clay bases in rinse-off formulations designed to leave skin feeling clean and refreshed." },
+      { "title": "Controlled Patch-Tested Integration", "body": "Professional brands validate inclusion rates, pH compatibility, and non-staining rinse performance during lab trials." }
+    ]
+  },
+  "privateLabel": {
+    "title": "Private Label Moroccan Blue Nila",
+    "subtitle": "Launch your own branded Blue Nila Powder or Blue Nila Stone line with compliant packaging, batch coding, and export documentation.",
+    "steps": [
+      { "title": "1. Format and Grade Selection", "body": "Choose between Blue Nila Powder (bulk or fine-sieved) and portioned Blue Nila Stone." },
+      { "title": "2. Packaging and Vessel Choice", "body": "Select UV-shielded glass/matte jars, barrier stand-up pouches, or rigid apothecary boxes." },
+      { "title": "3. Labeling and Regulatory Review", "body": "Apply waterproof labels with your brand artwork, batch code, net weight, and verified INCI declaration." },
+      { "title": "4. Quality Control and Dispatch", "body": "Final inspection and international shipping via DHL, FedEx, Aramex, TNT, EMS, or Chronopost." }
+    ],
+    "designEyebrow": "In-House Design Studio",
+    "designTitle": "Dedicated Label Designer — European and American Standards",
+    "designBody": "We provide our Private Label clients with a dedicated packaging and label designer who prepares commercial-ready product labels tailored to your brand identity and aligned with European (EU) and American (US FDA) cosmetic labeling standards.",
+    "designFeatures": [
+      { "title": "Custom Commercial Artwork", "body": "Professional label layout adapted to your jars, barrier pouches, or apothecary boxes." },
+      { "title": "EU and US Compliance Structure", "body": "Proper placement for INCI ingredients, net weight, origin, and external-use instructions." },
+      { "title": "Batch Date and Lot Coding", "body": "Clear production and batch date printing on every container for full supply-chain traceability." },
+      { "title": "Expiration Date Printing", "body": "Standardized expiration date (EXP / Best Before) formatted for European and American retail." }
+    ]
+  },
+  "wholesale": {
+    "title": "Bulk and Wholesale Supply",
+    "subtitle": "Direct B2B sourcing from Industrial Zone, Morocco for cosmetic manufacturers, distributors, importers, and professional spas.",
+    "logisticsTitle": "International Logistics Partners",
+    "paymentsTitle": "Accepted B2B Payment Methods",
+    "tiersTitle": "Wholesale Supply Capabilities"
+  },
+  "packaging": {
+    "title": "Packaging Specifications",
+    "subtitle": "Moisture-barrier bulk liners, shock-cushioned HDPE pails, and retail-ready Private Label vessels engineered for Blue Nila Powder and Stone."
+  },
+  "quality": {
+    "title": "Quality, Authenticity and Documentation",
+    "subtitle": "Our verification framework ensures full transparency on ingredient identity, batch traceability, and export compliance.",
+    "docsList": [
+      { "code": "COA", "title": "Certificate of Analysis", "desc": "Batch-specific physical appearance, moisture, and contaminant test results provided on request." },
+      { "code": "SDS / MSDS", "title": "Safety Data Sheet", "desc": "Handling, storage, PPE, and international transport classification for air and sea freight." },
+      { "code": "INCI", "title": "Ingredient and Colorant Declaration", "desc": "Confirmed composition and CI index documentation for EU CPNP, US MoCRA, and GCC SFDA filings." },
+      { "code": "ORIGIN", "title": "Batch Traceability and Origin", "desc": "Lot-coded dispatch from our Industrial Zone facility in Morocco." }
+    ]
+  },
+  "origin": {
+    "title": "Moroccan Origin and Traditional Uses",
+    "subtitle": "Understanding the cultural heritage of Blue Nila in southern Morocco and how traditional practices inform modern cosmetic standards.",
+    "sections": [
+      {
+        "heading": "Saharan and Southern Moroccan Heritage",
+        "body": "Blue Nila holds a longstanding place in southern Moroccan culture, closely connected to traditional indigo-dyed garments (melhfa) and ceremonial body care. Historically, small amounts of Nila were mixed with natural water or botanicals for short-contact cleansing rituals."
+      },
+      {
+        "heading": "From Traditional Souk to Modern Export",
+        "body": "While traditional markets sold Nila informally without standardized batch codes, modern cosmetic brands require consistent granulation, moisture-barrier packaging, and documented INCI/COA compliance. Our operation bridges this heritage with structured B2B quality control."
+      }
+    ]
+  },
+  "about": {
+    "title": "About BlueNilaPowder.com",
+    "subtitle": "A dedicated Moroccan specialist platform focused exclusively on Moroccan Blue Nila Powder and Moroccan Blue Nila Stone.",
+    "body1": "Unlike general multi-product trading sites that treat Blue Nila as a minor footnote alongside dozens of unrelated oils and clays, BlueNilaPowder.com is built exclusively for cosmetic brands, formulators, spas, and importers sourcing authentic Blue Nila formats.",
+    "body2": "Operating from Industrial Zone, Morocco, we provide direct wholesale supply, Private Label packaging, sample evaluation, and transparent technical documentation."
+  },
+  "blog": {
+    "title": "Blue Nila Knowledge Journal",
+    "subtitle": "Original technical guides, format comparisons, and regulatory insights for cosmetic buyers and spa professionals.",
+    "readMore": "Read Article",
+    "minRead": "min read",
+    "backToBlog": "Back to all articles"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Answers to common technical, regulatory, packaging, and wholesale ordering questions."
+  },
+  "contact": {
+    "title": "Contact Our Export Team",
+    "subtitle": "Reach our Moroccan B2B desk directly for wholesale pricing, sample dispatch, or technical documentation.",
+    "whatsappLabel": "WhatsApp B2B",
+    "emailLabel": "Export Email",
+    "locationLabel": "Facility Location",
+    "responseNote": "Our export team responds to all B2B inquiries within 24 business hours."
+  },
+  "quote": {
+    "title": "Request a Quote, Sample, or Technical Dossier",
+    "subtitle": "Complete the form below with your product format, quantity, and destination market. No off-site redirects—your inquiry goes directly to our export team.",
+    "fullName": "Full Name",
+    "company": "Company / Brand Name",
+    "email": "Business Email",
+    "country": "Destination Country",
+    "product": "Product Format",
+    "productPowder": "Moroccan Blue Nila Powder",
+    "productStone": "Moroccan Blue Nila Stone",
+    "productBoth": "Both Powder and Stone",
+    "serviceType": "Inquiry Type",
+    "serviceWholesale": "Bulk / Wholesale Order",
+    "servicePrivateLabel": "Private Label / OEM",
+    "serviceSample": "Sample Evaluation",
+    "serviceDocs": "Technical Docs (COA / SDS / INCI)",
+    "quantity": "Estimated Quantity (kg / units)",
+    "notes": "Packaging Preference and Additional Notes",
+    "submit": "Submit Quotation Request",
+    "submitting": "Submitting...",
+    "successTitle": "Quotation Request Received",
+    "successBody": "Thank you. Your inquiry has been logged for our export desk. For immediate assistance, you can also message us on WhatsApp B2B."
+  },
+  "legal": {
+    "privacyTitle": "Privacy Policy",
+    "privacyUpdated": "Last updated: December 2026",
+    "privacyIntro": "BlueNilaPowder.com collects only the business contact details you voluntarily submit via our quotation and contact forms to respond to wholesale, sample, and technical documentation requests.",
+    "termsTitle": "Terms and Conditions",
+    "termsUpdated": "Last updated: December 2026",
+    "termsIntro": "All wholesale, Private Label, and sample shipments are subject to confirmed proforma invoices, batch availability, and destination regulatory compliance verification by the importing buyer."
+  },
+  "footer": {
+    "tagline": "Specialist B2B supplier of Moroccan Blue Nila Powder and Moroccan Blue Nila Stone from Industrial Zone, Morocco.",
+    "colProducts": "Products",
+    "colCompany": "Resources",
+    "colLegal": "Legal and Support",
+    "colContact": "Export Contact",
+    "rights": "All rights reserved."
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "body": "The page you are looking for does not exist or has been moved.",
+    "cta": "Return to Homepage"
+  }
+}
