@@ -53,7 +53,7 @@ export default async function ContactPage({
           <div className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-bg-main p-2">
             <Image
               src="/images/icons/wholesale-export.webp"
-              alt=""
+              alt="WhatsApp B2B"
               width={32}
               height={32}
               className="h-7 w-7 object-contain"
@@ -74,7 +74,7 @@ export default async function ContactPage({
           <div className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-bg-main p-2">
             <Image
               src="/images/icons/quality-docs.webp"
-              alt=""
+              alt="Export Email"
               width={32}
               height={32}
               className="h-7 w-7 object-contain"
@@ -92,7 +92,7 @@ export default async function ContactPage({
           <div className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-bg-main p-2">
             <Image
               src="/images/icons/verified-badge.webp"
-              alt=""
+              alt="Marrakech Location"
               width={32}
               height={32}
               className="h-7 w-7 object-contain"

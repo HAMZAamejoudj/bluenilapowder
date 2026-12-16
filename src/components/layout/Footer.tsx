@@ -28,6 +28,7 @@ export function Footer({ locale }: { locale: Locale }) {
                 height={140}
                 className="h-28 w-auto object-contain"
               />
+              <span className="sr-only">Blue Nila Powder Home</span>
             </Link>
             <p className="text-sm leading-relaxed text-white/80">
               {t("tagline")}

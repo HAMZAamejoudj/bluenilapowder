@@ -49,7 +49,7 @@ export default async function BenefitsPage({
 
       <div className="mt-8 flex items-start gap-4 rounded-xl border border-border-subtle bg-white p-6">
         <div className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-bg-main p-1.5">
-          <Image src="/images/icons/verified-beauty.webp" alt="" width={28} height={28} className="h-7 w-7 object-contain" />
+          <Image src="/images/icons/verified-beauty.webp" alt="Responsible Cosmetic Positioning" width={28} height={28} className="h-7 w-7 object-contain" />
         </div>
         <div>
           <h2 className="text-sm font-bold text-indigo-primary">
@@ -68,7 +68,7 @@ export default async function BenefitsPage({
             className="rounded-2xl border border-border-subtle bg-white p-7"
           >
             <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-bg-main p-2">
-              <Image src={CARD_ICONS[i % CARD_ICONS.length]} alt="" width={36} height={36} className="h-8 w-8 object-contain" />
+              <Image src={CARD_ICONS[i % CARD_ICONS.length]} alt={c.title} width={36} height={36} className="h-8 w-8 object-contain" />
             </div>
             <h2 className="text-xl font-bold text-indigo-primary">{c.title}</h2>
             <p className="mt-3 text-sm leading-relaxed text-text-secondary">

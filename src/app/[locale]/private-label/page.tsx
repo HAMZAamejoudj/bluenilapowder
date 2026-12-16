@@ -85,7 +85,7 @@ export default async function PrivateLabelPage({
               <div className="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-lg bg-white p-1.5">
                 <Image
                   src={DESIGN_ICONS[i % DESIGN_ICONS.length]}
-                  alt=""
+                  alt={feat.title}
                   width={28}
                   height={28}
                   className="h-7 w-7 object-contain"

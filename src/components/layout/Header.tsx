@@ -66,6 +66,7 @@ export function Header({ locale }: { locale: Locale }) {
                 priority
                 className="h-24 w-auto object-contain sm:h-28"
               />
+              <span className="sr-only">Blue Nila Powder</span>
             </Link>
 
             {/* Curved Gold-Edged Divider SVG (Moroccan Organic Products style) */}

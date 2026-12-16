@@ -24,6 +24,20 @@ const APP_CARD_ICONS = [
   "/images/icons/quality-docs.webp",
 ];
 
+const HERO_TITLES: Record<Locale, string> = {
+  en: "Moroccan Blue Nila — Powder and Stone Supplier",
+  fr: "Nila Bleue Marocaine — Fournisseur Poudre et Pierre",
+  ar: "النيلة الزرقاء المغربية — مورد المسحوق والحجر",
+  es: "Nila Azul Marroquí — Proveedor de Polvo y Piedra",
+};
+
+const HERO_META_DESCRIPTIONS: Record<Locale, string> = {
+  en: "Source authentic Moroccan Blue Nila Powder and Stone with batch COA, SDS, and Private Label options from Marrakech.",
+  fr: "Approvisionnement en Poudre et Pierre de Nila bleue marocaine avec COA, FDS et Marque Blanche depuis Marrakech.",
+  ar: "توريد مسحوق وحجر النيلة الزرقاء المغربية مع شهادة التحليل COA والعلامة الخاصة من مراكش.",
+  es: "Suministro de Polvo y Piedra de Nila azul marroquí con COA, FDS y Marca Blanca desde Marrakech.",
+};
+
 export async function generateMetadata({
   params,
 }: {
@@ -31,12 +45,11 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const loc = locale as Locale;
-  const t = await getTranslations({ locale: loc, namespace: "hero" });
   return buildMetadata({
     locale: loc,
     path: "/",
-    title: "Blue Nila Powder — Moroccan Blue Nila Powder and Stone",
-    description: t("subtitle"),
+    title: HERO_TITLES[loc],
+    description: HERO_META_DESCRIPTIONS[loc],
   });
 }
 
@@ -71,26 +84,26 @@ export default async function HomePage({
     {
       href: "/products/blue-nila-powder",
       title: powder.name[loc],
-      subtitle: powder.shortDescription[loc],
+      subtitle: "Ready-to-blend dry cosmetic grade for labs and hammam masks.",
       image: "/images/products/raw-blue-nila-powder.webp",
     },
     {
       href: "/products/blue-nila-stone",
       title: stone.name[loc],
-      subtitle: stone.shortDescription[loc],
+      subtitle: "Solid traditional blocks in cushioned export containers.",
       image: "/images/products/blue-nila-stone-hero.webp",
     },
     {
       href: "/nila-powder-vs-stone",
       title: comp("title"),
-      subtitle: comp("subtitle"),
+      subtitle: "Side-by-side format specifications for B2B buyers.",
       image: "/images/packaging/private-label-nila.webp",
     },
     {
       href: "/quality",
       title: home("transparencyTitle"),
-      subtitle: home("transparencyBody"),
-      image: "/images/products/raw-blue-nila-powder.webp",
+      subtitle: "Batch-tracked COA, SDS, and INCI compliance dossiers.",
+      image: "/images/blog/authentic-nila.webp",
     },
   ];
 
@@ -125,19 +138,19 @@ export default async function HomePage({
             <div className="mt-7 flex flex-wrap gap-x-6 gap-y-2.5 text-xs font-semibold text-[#ecd086]">
               <span className="flex items-center gap-2">
                 <span className="inline-flex h-6 w-6 items-center justify-center rounded-md bg-white/95 p-0.5">
-                  <Image src="/images/icons/verified-badge.webp" alt="" width={18} height={18} className="h-4 w-4 object-contain" />
+                  <Image src="/images/icons/verified-badge.webp" alt={hero("badge1")} width={18} height={18} className="h-4 w-4 object-contain" />
                 </span>
                 {hero("badge1")}
               </span>
               <span className="flex items-center gap-2">
                 <span className="inline-flex h-6 w-6 items-center justify-center rounded-md bg-white/95 p-0.5">
-                  <Image src="/images/icons/quality-docs.webp" alt="" width={18} height={18} className="h-4 w-4 object-contain" />
+                  <Image src="/images/icons/quality-docs.webp" alt={hero("badge2")} width={18} height={18} className="h-4 w-4 object-contain" />
                 </span>
                 {hero("badge2")}
               </span>
               <span className="flex items-center gap-2">
                 <span className="inline-flex h-6 w-6 items-center justify-center rounded-md bg-white/95 p-0.5">
-                  <Image src="/images/icons/wholesale-export.webp" alt="" width={18} height={18} className="h-4 w-4 object-contain" />
+                  <Image src="/images/icons/wholesale-export.webp" alt={hero("badge3")} width={18} height={18} className="h-4 w-4 object-contain" />
                 </span>
                 {hero("badge3")}
               </span>
@@ -159,7 +172,9 @@ export default async function HomePage({
           <h2 className="section-h2 mt-2 text-indigo-primary">
             {home("formatsTitle")}
           </h2>
-          <p className="mt-3 text-text-secondary">{home("formatsSubtitle")}</p>
+          <p className="mt-3 text-text-secondary">
+            Discover {home("formatsSubtitle")}
+          </p>
         </div>
 
         <div className="mt-10 grid gap-8 md:grid-cols-2">
@@ -347,7 +362,7 @@ export default async function HomePage({
               <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-bg-main p-2">
                 <Image
                   src={APP_CARD_ICONS[i % APP_CARD_ICONS.length]}
-                  alt=""
+                  alt={c.title}
                   width={36}
                   height={36}
                   className="h-8 w-8 object-contain"
@@ -386,7 +401,7 @@ export default async function HomePage({
             <div className="grid gap-4 pt-4 sm:grid-cols-2">
               <div className="rounded-xl border border-white/15 bg-white/10 p-4">
                 <div className="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-white p-1.5">
-                  <Image src="/images/icons/wholesale-export.webp" alt="" width={24} height={24} className="h-6 w-6 object-contain" />
+                  <Image src="/images/icons/wholesale-export.webp" alt="International Logistics" width={24} height={24} className="h-6 w-6 object-contain" />
                 </div>
                 <div className="mt-2.5 text-sm font-bold">Logistics</div>
                 <p className="mt-1 text-xs text-white/80">
@@ -395,7 +410,7 @@ export default async function HomePage({
               </div>
               <div className="rounded-xl border border-white/15 bg-white/10 p-4">
                 <div className="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-white p-1.5">
-                  <Image src="/images/icons/private-label.webp" alt="" width={24} height={24} className="h-6 w-6 object-contain" />
+                  <Image src="/images/icons/private-label.webp" alt="Marrakech Origin" width={24} height={24} className="h-6 w-6 object-contain" />
                 </div>
                 <div className="mt-2.5 text-sm font-bold">Origin</div>
                 <p className="mt-1 text-xs text-white/80">{SITE_CONFIG.location}</p>
@@ -425,7 +440,7 @@ export default async function HomePage({
         </div>
       </section>
 
-      {/* Section 07 — Educational Journal (#F5F4FA, seamless) */}
+      {/* Section 07 — Educational Journal (#F5F4FA, concise anchor links) */}
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
@@ -446,9 +461,8 @@ export default async function HomePage({
 
         <div className="mt-8 grid gap-6 md:grid-cols-3">
           {BLOG_ARTICLES.slice(0, 3).map((art) => (
-            <Link
+            <article
               key={art.slug}
-              href={`/blog/${art.slug}`}
               className="group flex flex-col overflow-hidden rounded-2xl border border-border-subtle bg-white transition-shadow hover:shadow-md"
             >
               <div className="relative aspect-[16/10] w-full">
@@ -466,17 +480,19 @@ export default async function HomePage({
                     {art.category[loc]} · {art.readTimeMinutes} {blogT("minRead")}
                   </span>
                   <h3 className="mt-2 text-lg font-bold text-indigo-primary">
-                    {art.title[loc]}
+                    <Link
+                      href={`/blog/${art.slug}`}
+                      className="hover:text-nila-accent"
+                    >
+                      {art.title[loc]}
+                    </Link>
                   </h3>
                   <p className="mt-2 text-sm text-text-secondary">
                     {art.excerpt[loc]}
                   </p>
                 </div>
-                <span className="mt-4 text-xs font-bold text-indigo-primary">
-                  {blogT("readMore")} →
-                </span>
               </div>
-            </Link>
+            </article>
           ))}
         </div>
       </section>

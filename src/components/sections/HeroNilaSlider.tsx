@@ -100,25 +100,25 @@ export function HeroNilaSlider({ slides }: { slides: HeroNilaSlide[] }) {
                 alt={slide.title}
                 fill
                 priority={idx === 0}
-                sizes="(max-width: 1024px) 90vw, 520px"
+                sizes="(max-width: 1024px) 90vw, 470px"
                 className="object-cover"
               />
               <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0D1942]/95 via-[#0D1942]/65 to-transparent p-6 pt-16 text-white">
                 <div className="flex items-end justify-between gap-3">
                   <div>
-                    <h3 className="text-lg font-bold leading-snug text-white">
+                    <p className="text-lg font-bold leading-snug text-white">
                       {slide.title}
-                    </h3>
+                    </p>
                     <p className="mt-1 line-clamp-2 text-xs text-white/80">
                       {slide.subtitle}
                     </p>
                   </div>
                   <Link
                     href={slide.href}
-                    aria-label={slide.title}
                     className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#ecd086] text-[#0D1942] transition-transform hover:scale-105"
                   >
-                    <ArrowUpRight className="h-4 w-4" />
+                    <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                    <span className="sr-only">{slide.title}</span>
                   </Link>
                 </div>
               </div>

@@ -62,7 +62,7 @@ export default async function QualityPage({
                 {doc.code}
               </span>
               <div className="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-bg-main p-1.5">
-                <Image src={DOC_ICONS[idx % DOC_ICONS.length]} alt="" width={28} height={28} className="h-7 w-7 object-contain" />
+                <Image src={DOC_ICONS[idx % DOC_ICONS.length]} alt={doc.title} width={28} height={28} className="h-7 w-7 object-contain" />
               </div>
             </div>
             <h2 className="mt-4 text-xl font-bold text-indigo-primary">
